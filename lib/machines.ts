@@ -200,6 +200,10 @@ export const COMPANY_INFO = {
   tagline: 'Raj Engineering — Engineering Excellence, Reliable Solutions.',
   location: 'Pipaliya, Rajkot, Gujarat, India',
   mapUrl: 'https://maps.app.goo.gl/TbPVvsE2xRHnjv228',
+  coordinates: {
+    lat: 22.102904,
+    lng: 70.7942269,
+  },
   email: 'rajengineering1977@gmail.com',
   contacts: [
     {

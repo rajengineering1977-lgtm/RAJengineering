@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { Outfit, Public_Sans, JetBrains_Mono } from 'next/font/google';
+import MapsQuotaGuard from '@/components/MapsQuotaGuard';
 import './globals.css';
 
 const outfit = Outfit({
@@ -48,6 +49,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       className={`${outfit.variable} ${publicSans.variable} ${jetbrainsMono.variable}`}
     >
       <body className="min-h-screen bg-[#060b14] text-slate-100 antialiased selection:bg-[#00d4aa]/25 selection:text-[#00d4aa]" suppressHydrationWarning>
+        <MapsQuotaGuard />
         {children}
       </body>
     </html>
